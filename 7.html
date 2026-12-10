@@ -1,0 +1,220 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+
+<body bgcolor="#e6f2f5" text="#333333">
+
+    <header>
+        <center>
+            <font color="#287786" size="6">
+                <b>CHITKARA UNIVERSITY</b>
+            </font>
+
+            <h2>Student Registration Portal</h2>
+
+            <p>Enter your details carefully to complete the registration form.</p>
+        </center>
+    </header>
+
+    <hr color="#78b7c5" size="3">
+
+    <main>
+        <form action="#register" method="get">
+
+            <fieldset>
+                <legend>
+                    <font color="#287786" size="4">
+                        <b>Personal Details</b>
+                    </font>
+                </legend>
+
+                <table width="100%" cellpadding="8">
+                    <tr>
+                        <td width="50%" valign="top">
+                            <b>Full Name:</b><br>
+                            <input type="text" name="fullname"
+                            placeholder="Enter your name" required size="35">
+                        </td>
+
+                        <td width="50%" valign="top">
+                            <b>Roll Number:</b><br>
+                            <input type="text" name="rollno"
+                            placeholder="Enter 10 digit roll number"
+                            required size="35" minlength="10"
+                            maxlength="10" pattern="[0-9]{10}">
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <b>Father's Name:</b><br>
+                            <input type="text" name="guardian"
+                            placeholder="Enter father's name" required size="35">
+                        </td>
+
+                        <td>
+                            <b>Password:</b><br>
+                            <input type="password" name="password"
+                            placeholder="Enter password" minlength="6"
+                            maxlength="15" required size="35">
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <b>Age:</b><br>
+                            <input type="number" name="age"
+                            min="16" max="30" required>
+                        </td>
+
+                        <td>
+                            <b>Gender:</b><br>
+                            <input type="radio" name="gender" value="male" required> Male
+                            <input type="radio" name="gender" value="female"> Female
+                            <input type="radio" name="gender" value="other"> Other
+                        </td>
+                    </tr>
+                </table>
+            </fieldset>
+
+            <br>
+
+            <fieldset>
+                <legend>
+                    <font color="#287786" size="4">
+                        <b>Academic Details</b>
+                    </font>
+                </legend>
+
+                <table width="100%" cellpadding="8">
+                    <tr>
+                        <td width="50%" valign="top">
+                            <b>Select Your Branch:</b><br>
+
+                            <select name="branch" required>
+                                <option value="">Choose Branch</option>
+                                <option value="cse">Computer Science (CSE)</option>
+                                <option value="ece">Electronics (ECE)</option>
+                                <option value="me">Mechanical Engineering</option>
+                            </select>
+
+                            <br><br>
+
+                            <b>Academic Year:</b><br>
+                            <input type="radio" name="year" value="1st Year" required> 1st Year
+                            <input type="radio" name="year" value="2nd Year"> 2nd Year
+
+                            <br><br>
+
+                            <b>Semester:</b><br>
+                            <select name="semester" required>
+                                <option value="">Select Semester</option>
+                                <option value="sem1">Semester 1</option>
+                                <option value="sem2">Semester 2</option>
+                            </select>
+                        </td>
+
+                        <td width="50%" valign="top">
+                            <b>My Interests:</b><br><br>
+
+                            <input type="checkbox" name="interests" value="Web Development">
+                            Web Development<br>
+
+                            <input type="checkbox" name="interests" value="AI">
+                            Artificial Intelligence<br>
+
+                            <input type="checkbox" name="interests" value="Cyber Security">
+                            Cyber Security<br>
+
+                            <input type="checkbox" name="interests" value="App Development">
+                            App Development
+                        </td>
+                    </tr>
+                </table>
+            </fieldset>
+
+            <br>
+
+            <fieldset>
+                <legend>
+                    <font color="#287786" size="4">
+                        <b>Contact Details</b>
+                    </font>
+                </legend>
+
+                <table width="100%" cellpadding="8">
+                    <tr>
+                        <td width="50%" valign="top">
+                            <b>Email Address:</b><br>
+                            <input type="email" name="email"
+                            placeholder="Enter your email" required size="35">
+
+                            <br><br>
+
+                            <b>Mobile Number:</b><br>
+                            <input type="tel" name="phone"
+                            placeholder="Enter 10 digit number"
+                            pattern="[0-9]{10}" minlength="10"
+                            maxlength="10" required size="35">
+
+                            <br><br>
+
+                            <b>Residence Type:</b><br>
+                            <input type="radio" name="residence" value="Hosteller" required>
+                            Hosteller
+
+                            <input type="radio" name="residence" value="Day Scholar">
+                            Day Scholar
+                        </td>
+
+                        <td width="50%" valign="top">
+                            <b>Address:</b><br>
+                            <textarea name="address" rows="5" cols="35"
+                            placeholder="Enter your address" required></textarea>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td colspan="2">
+                            <hr color="#78b7c5">
+
+                            <input type="checkbox" name="terms" required>
+                            I confirm that all the details entered by me are correct.
+                        </td>
+                    </tr>
+                </table>
+            </fieldset>
+
+            <br>
+
+            <center>
+                <input type="submit" value="SUBMIT">
+                &nbsp;&nbsp;
+                <input type="reset" value="CLEAR">
+            </center>
+
+        </form>
+    </main>
+
+    <br>
+
+    <hr color="#78b7c5" size="2">
+
+    <footer>
+        <center>
+            <font color="#287786">
+                <b>CHITKARA UNIVERSITY</b>
+            </font>
+
+            <p>Student Registration Form</p>
+            <p>EXPLORE YOUR POTENTIAL</p>
+        </center>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,205 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Student Campus Portal</title>
+</head>
+
+<body bgcolor="#F3F6FB" text="#243247">
+
+    <center>
+        <table width="100%" bgcolor="#173B67" cellpadding="12">
+            <tr>
+                <td align="center">
+                    <h1><font color="white">MY STUDENT PORTAL</font></h1>
+                    <h3><font color="#DCE9F7">College Information and Student Services</font></h3>
+                    <p><font color="white"><b>Welcome, Divyanka Gupta</b> | Student ID: 2610991062 | Course: B.Tech CSE CORE</font></p>
+                </td>
+            </tr>
+        </table>
+    </center>
+
+    <hr color="#9BB2CC">
+
+    <center>
+        <a href="#home"><font color="#173B67">Home</font></a> |
+        <a href="#subjects"><font color="#173B67">My Subjects</font></a> |
+        <a href="#activities"><font color="#173B67">Activities</font></a> |
+        <a href="#profile"><font color="#173B67">Profile</font></a> |
+        <a href="#guidelines"><font color="#173B67">College Rules</font></a> |
+        <a href="#application"><font color="#173B67">Application Form</font></a>
+    </center>
+
+    <hr color="#9BB2CC">
+
+    <h2 id="home"><font color="#173B67">Welcome to Chitkara's Student Portal</font></h2>
+
+    <p>This is my student portal webpage. It contains information about my 
+        <ul>
+            <li>Subjects</li>
+            <li>College Activities</li>
+            <li>Student Profile</li>
+            <li>An Application Form</li>
+        </ul>
+
+    <h3><font color="#B45309">LATEST NOTICE</font></h3>
+
+    <p>All students should check the college notice board regularly for important updates.</p>
+    <p>Students should complete their assignments and submit them before the last date.</p>
+    <p>Students must inform their parents to fill all the pending dues/fee payments before 25/12/26.</p>
+
+    <hr color="#9BB2CC">
+
+    <h2 id="subjects"><font color="#173B67">ACADEMIC SCORE</font></h2>
+
+    <table border="1" width="100%" cellpadding="7" bgcolor="white">
+        <tr bgcolor="#DCE9F7">
+            <th>Subject Code</th>
+            <th>Subject Name</th>
+            <th>Faculty Name</th>
+            <th>Marks</th>
+        </tr>
+        <tr>
+            <td>26CSE0101</td>
+            <td>Introduction to Web TechnologyL</td>
+            <td>Mr. Aman Thakur</td>
+            <td>99</td>
+        </tr>
+        <tr>
+            <td>26CSE0102</td>
+            <td>Structured Programming in C</td>
+            <td>Mr. Prabjot Singh</td>
+            <td>90</td>
+        </tr>
+        <tr>
+            <td>26CSE0103</td>
+            <td>Fundamentals in Computer Science</td>
+            <td>Mr. Kuljeet Singh</td>
+            <td>100</td>
+        </tr>
+        <tr>
+            <td>26CSE0104</td>
+            <td>Linear Algebra and Calculus</td>
+            <td>Mr. Gurpreet Singh</td>
+            <td>94</td>
+        </tr>
+    </table>
+
+    <hr color="#9BB2CC">
+
+    <h2 id="activities"><font color="#173B67">COLLEGE ACTIVITIES</font></h2>
+
+    <p>Some activities organised by our college are given below:</p>
+
+    <table border="1" width="100%" cellpadding="7" bgcolor="white">
+        <tr bgcolor="#DCE9F7">
+            <th>Activity</th>
+            <th>Date</th>
+            <th>Venue</th>
+        </tr>
+        <tr>
+            <td>Dance Competition</td>
+            <td>12 December 2026</td>
+            <td>College Auditorium</td>
+        </tr>
+        <tr>
+            <td>Web Development Hackathon</td>
+            <td>15 December 2026</td>
+            <td>Computer Lab</td>
+        </tr>
+        <tr>
+            <td>Annual Sports Day</td>
+            <td>18 December 2026</td>
+            <td>Sports Ground</td>
+        </tr>
+        <tr>
+            <td>Pottery Workshop</td>
+            <td>20 December 2026</td>
+            <td>Main Hall</td>
+        </tr>
+    </table>
+
+    <hr color="#9BB2CC">
+
+    <h2 id="profile"><font color="#173B67">MY STUDENT PROFILE</font></h2>
+
+    <p><b>Name:</b> Divyanka Gupta</p>
+    <p><b>Student ID:</b> 2610991062</p>
+    <p><b>Course:</b> B.Tech CSE-CORE</p>
+    <p><b>Year:</b> First Year</p>
+    <p><b>College:</b> Chitkara University</p>
+    <p><b>Hobby:</b> Dancing and listening to music</p>
+
+    <hr color="#9BB2CC">
+
+    <h2 id="guidelines"><font color="#173B67">COLLEGE RULES</font></h2>
+
+    <ol>
+        <li>Students should come to class on time.</li>
+        <li>Students should carry their college ID cards.</li>
+        <li>Assignments should be submitted before the deadline.</li>
+        <li>Keep classrooms and the campus clean.</li>
+        <li>Follow the instructions given by teachers.</li>
+    </ol>
+
+    <hr color="#9BB2CC">
+
+    <h2 id="application"><font color="#173B67">STUDENT APPLICATION FORM</font></h2>
+
+    <p>Fill in this form to send an application to the college office.</p>
+
+    <form>
+        <label>Student Name:</label><br>
+        <input type="text" name="studentname" placeholder="Enter your name"><br><br>
+
+        <label>Student ID:</label><br>
+        <input type="text" name="studentid" placeholder="Enter your ID"><br><br>
+
+        <label>Application Type:</label><br>
+        <select name="applicationtype">
+            <option>Leave Application</option>
+            <option>Fee Related Query</option>
+            <option>Class Related Query</option>
+            <option>Other</option>
+        </select><br><br>
+
+        <label>Date:</label><br>
+        <input type="date" name="date"><br><br>
+
+        <label>Message:</label><br>
+        <textarea name="message" rows="4" cols="35" placeholder="Write your application here"></textarea><br><br>
+
+        <input type="submit" value="Submit Application">
+        <input type="reset" value="Clear Form">
+    </form>
+
+    <hr color="#9BB2CC">
+
+    <h3><font color="#173B67">Contact Information</font></h3>
+
+    <p>For any questions, students can contact the college office.</p>
+    <p>
+    Email: <a href="mailto:admissions@chitkara.edu.in">
+        admissions@chitkara.edu.in
+    </a>
+</p>
+    <p>Office Hours: Monday to Saturday, 9:00 AM to 5:00 PM</p>
+
+    <hr color="#9BB2CC">
+
+    <center>
+        <table width="100%" bgcolor="#173B67" cellpadding="12">
+            <tr>
+                <td align="center">
+                    <font color="white">
+                        <b>My Student Campus Portal</b><br>
+                        Thank You for Visiting!<br><br>
+                        <a href="#home"><font color="#DCE9F7">Back to Top</font></a>
+                    </font>
+                </td>
+            </tr>
+        </table>
+    </center>
+
+</body>
+</html>
